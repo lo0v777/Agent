@@ -1,0 +1,65 @@
+@import "./libs/_vars.scss";
+@import "./libs/_utils.scss";
+
+.input_wrapper {
+    position: fixed;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    max-width: 700px;
+    width: 90%;
+    display: flex;
+    gap: 10px;
+    align-items: flex-end; 
+    background: white;
+    padding: 10px 15px;
+    border-radius: 25px;
+    box-sizing: border-box;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  }
+
+  .input_element {
+    flex-grow: 1;
+    min-height: 80px;
+    max-height: 200px;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 1px solid $primary-color;
+    border-radius: 20px;
+    resize: none; 
+    overflow-y: auto;
+    box-sizing: border-box;
+    outline: none;
+    transition: box-shadow 0.3s ease;
+  }
+
+  .input_element:focus {
+    box-shadow: 0 0 8px $primary-color;
+    border-color: darken($primary-color, 15%);
+  }
+
+//   .send_button {
+//     padding: 10px 20px;
+//     background: $primary-color;
+//     color: white;
+//     border: none;
+//     border-radius: 30px;
+//     cursor: pointer;
+//     font-weight: bold;
+//     transition: background-color 0.3s ease;
+//   }
+
+//   .send_button:hover {
+//     background: darken($primary-color, 15%);
+//   }
+
+  @media (max-width: 600px) {
+    .input_wrapper {
+      max-width: 300px;
+      width: 90%;
+    }
+    .input_element {
+      min-height: 60px;
+    }
+  }
