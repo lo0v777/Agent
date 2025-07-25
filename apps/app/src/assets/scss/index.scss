@@ -1,6 +1,6 @@
 @use "./global.scss";
-@use "./header_agent.scss";
-@use "./body_agent.scss";
-
-
-
+@use "./agent.scss";
+@use "./error.scss";
+@use "./not-founded.scss";
+@use './libs/vars.scss';
+@use './libs/utils.scss';

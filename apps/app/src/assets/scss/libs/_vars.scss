@@ -1,4 +1,16 @@
-$primary-color: #2b6cb0;
-$shadow-color: #4486cd;
-$bg-color: #b4bfc964;
-$some-some: red
+:root {
+  --main-padding: 9px;
+}
+
+.light {
+  --main-color: white;
+  --background-color: #12121f;
+  --message-color: #f0f0f0;
+}
+
+.dark {
+
+  --main-color: #12121f;
+  --background-color: white;
+  --message-color: #333;;
+}

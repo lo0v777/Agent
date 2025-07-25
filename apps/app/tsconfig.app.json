@@ -23,6 +23,7 @@
       "@common/*": ["../../libs/common/*"],
       "@micro/*": ["../../libs/microservices/*"],
     },
+    "types": ["svelte", "node"]
   },
   "include": ["src/**/*.ts", "src/**/*.js", "src/**/*.svelte"]
 }
